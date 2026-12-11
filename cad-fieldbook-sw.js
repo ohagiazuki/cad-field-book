@@ -4,7 +4,7 @@ const CACHE_PREFIX = 'cad-fieldbook-offline-';
 // Increment this value whenever the web application is published.
 // Static files are served cache-first, so reusing an old value would keep an
 // older main.dart.js even after a new build has been deployed.
-const BUILD_VERSION = 'f95c55715f8a';
+const BUILD_VERSION = 'ba61d61738ac';
 const CACHE_NAME = `${CACHE_PREFIX}${BUILD_VERSION}`;
 const CORE_FILES = [
   './',
