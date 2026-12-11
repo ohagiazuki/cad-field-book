@@ -4,7 +4,8 @@ const CACHE_PREFIX = 'cad-fieldbook-offline-';
 // Increment this value whenever the web application is published.
 // Static files are served cache-first, so reusing an old value would keep an
 // older main.dart.js even after a new build has been deployed.
-const CACHE_NAME = `${CACHE_PREFIX}20261127-intersection-pitch572`;
+const BUILD_VERSION = 'f95c55715f8a';
+const CACHE_NAME = `${CACHE_PREFIX}${BUILD_VERSION}`;
 const CORE_FILES = [
   './',
   'index.html',
@@ -12,6 +13,12 @@ const CORE_FILES = [
   'flutter_bootstrap.js',
   'binary_dxf.js',
   'main.dart.js',
+  `flutter_bootstrap.js?v=${BUILD_VERSION}`,
+  `main.dart.js?v=${BUILD_VERSION}`,
+  `survey_html_save.js?v=${BUILD_VERSION}`,
+  'survey_plan_pdf.js',
+  'assets/assets/templates/survey_pin_input_table.xlsx',
+  'assets/assets/templates/survey_pin_photo_ledger.xlsx',
   'manifest.json',
   'favicon.png',
   'icons/Icon-192.png',
